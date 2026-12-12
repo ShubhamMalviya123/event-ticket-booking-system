@@ -1,0 +1,1 @@
+The API test suite expects a dedicated PostgreSQL database. Configure TEST_DATABASE_URL in your shell or .env and run Prisma migrations against that database before running Jest. Do not point tests at production data.

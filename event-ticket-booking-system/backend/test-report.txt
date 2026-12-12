@@ -1,0 +1,1 @@
+NOT RUN — This is a fresh project scaffold. Configure PostgreSQL, install dependencies, run Prisma migrations, then run `npm run test:coverage` and replace this file with the actual test output.

@@ -1,0 +1,1 @@
+Add real screenshots of the running application here before submission. Suggested captures: event discovery, login/register, booking confirmation, My Bookings, and Admin event management. Do not use mock or fabricated screenshots.
